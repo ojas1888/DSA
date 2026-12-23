@@ -13,7 +13,7 @@ public:
                 suffix=1;
             }
             prefix=prefix*nums[i];
-            suffix=suffix*nums[n-1-i];
+            suffix=suffix*nums[n-i-1];
             ans=max(ans,max(prefix,suffix));
         }
         return ans;
