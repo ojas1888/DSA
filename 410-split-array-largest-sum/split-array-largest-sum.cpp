@@ -16,7 +16,7 @@ public:
         return sum;
     }
 
-    int Calculate(vector<int> &nums,int mid,int k){
+    int Calculate(vector<int> &nums,int mid){
         int count=1;
         long long sum=0;
         for(int i=0;i<nums.size();i++){
@@ -39,7 +39,7 @@ public:
         int high=Sum(nums);
         while(low<=high){
             int mid=(low+high)/2;
-            if(Calculate(nums,mid,k)<=k){
+            if(Calculate(nums,mid)<=k){
                 high=mid-1;
             }
             else{
