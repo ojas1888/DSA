@@ -30,7 +30,7 @@ public:
         }
         return count;
     }
-
+    
     int splitArray(vector<int>& nums, int k) {
         if(k>nums.size()){
             return -1;
